@@ -1,0 +1,71 @@
+
+======================================================================
+Na3SbS4   (system: Na-Sb-S)
+======================================================================
+Downloaded 84 entries; 12 are stable.
+Most stable Na3SbS4: mp-aaaaapbb-GGA, energy above hull = 6.7 meV/atom (metastable)
+
+Products in each voltage range vs Na/Na+ (low voltage = sodium-rich, like a Na anode):
+  0.00 - 0.53 V   Na2S, Na3Sb
+                  reaction: Na3SbS4 + 8 Na -> Na3Sb + 4 Na2S
+  0.53 - 0.84 V   Na2S, NaSb
+                  reaction: Na3SbS4 + 6 Na -> NaSb + 4 Na2S
+  0.84 - 1.17 V   Na2S, Sb
+                  reaction: Na3SbS4 + 5 Na -> 4 Na2S + Sb
+  1.17 - 1.54 V   Na2S, Na3SbS3
+                  reaction: Na3SbS4 + 2 Na -> Na3SbS3 + Na2S
+  1.54 - 1.56 V   Na3SbS3, NaS
+                  reaction: Na3SbS4 + Na -> Na3SbS3 + NaS
+  1.56 - 1.65 V   Na3SbS3, NaS2
+                  reaction: Na3SbS4 + 0.5 Na -> 0.5 NaS2 + Na3SbS3
+  1.65 - 1.81 V   NaS2, NaSbS2
+                  reaction: Na3SbS4 -> NaS2 + NaSbS2 + Na
+  1.81 - 2.18 V   Na2S5, NaSbS2
+                  reaction: Na3SbS4 -> NaSbS2 + 0.4 Na2S5 + 1.2 Na
+  2.18 - 2.98 V   Na2S5, Sb2S3
+                  reaction: Na3SbS4 -> 0.5 Na2S5 + 0.5 Sb2S3 + 2 Na
+  2.98 - ... V   S, Sb2S3
+                  reaction: Na3SbS4 -> 0.5 Sb2S3 + 2.5 S + 3 Na
+
+Band gaps of the products formed at the sodium anode (0 V):
+  Na2S      2.44 eV  (mp-aaaaaayy)  moderate gap
+  Na3Sb     0.39 eV  (mp-aaaaalua)  small gap: likely to conduct electrons
+
+======================================================================
+Na3PS4   (system: Na-P-S)
+======================================================================
+Downloaded 95 entries; 19 are stable.
+Most stable Na3PS4: mp-aaaabqpa-GGA, energy above hull = 0.0 meV/atom (stable)
+
+Products in each voltage range vs Na/Na+ (low voltage = sodium-rich, like a Na anode):
+  0.00 - 0.28 V   Na2S, Na3P
+                  reaction: Na3PS4 + 8 Na -> Na3P + 4 Na2S
+  0.28 - 0.63 V   Na2S, NaP
+                  reaction: Na3PS4 + 6 Na -> NaP + 4 Na2S
+  0.63 - 0.99 V   Na2S, Na3P11
+                  reaction: Na3PS4 + 5.273 Na -> 0.09091 Na3P11 + 4 Na2S
+  0.99 - 1.13 V   Na2S, NaP7
+                  reaction: Na3PS4 + 5.143 Na -> 0.1429 NaP7 + 4 Na2S
+  1.13 - 1.23 V   Na2PS3, Na2S
+                  reaction: Na3PS4 + Na -> Na2PS3 + Na2S
+  1.23 - 2.11 V   Na3PS4
+                  reaction: Na3PS4 -> Na3PS4
+  2.11 - 2.21 V   Na2PS3, Na2S5
+                  reaction: Na3PS4 -> Na2PS3 + 0.2 Na2S5 + 0.6 Na
+  2.21 - 2.98 V   Na2S5, P2S7
+                  reaction: Na3PS4 -> 0.5 P2S7 + 0.1 Na2S5 + 2.8 Na
+  2.98 - ... V   P2S7, S
+                  reaction: Na3PS4 -> 0.5 P2S7 + 0.5 S + 3 Na
+
+Band gaps of the products formed at the sodium anode (0 V):
+  Na2S      2.44 eV  (mp-aaaaaayy)  moderate gap
+  Na3P      0.40 eV  (mp-aaaaacjm)  small gap: likely to conduct electrons
+
+Plot saved as voltage_profile.png
+
+Notes
+- Compare the Na3SbS4 reactions with Supplementary Table 1 of Yuan et al.,
+  Energy Environ. Sci. 2025, 18, 4288 (DOI 10.1039/D4EE06171C). That table
+  gives voltages vs Na15Sn4/Na+, about 0.1 V above Na/Na+.
+- These are 0 K DFT (GGA) predictions: they show which products can form,
+  not how fast. GGA band gaps are usually lower than measured ones.
