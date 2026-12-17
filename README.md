@@ -47,7 +47,7 @@ The reaction sequence is the same, and every voltage is offset by about 0.10 V. 
 
 ## Interpretation
 
-Both electrolytes are thermodynamically unstable against sodium. Each one reduces to wide-gap Na₂S plus a small-gap phase (Na₃Sb or Na₃P). On thermodynamics alone, both would therefore be expected to form a mixed-conducting interphase. Yet Yuan et al. report that Na₃SbS₄ forms a homogeneous protective interlayer against a sodium alloy anode. That suggests factors this calculation does not capture decide whether the interphase protects the cell: the anode chemistry, how the products are arranged, and reaction kinetics. Those are questions for experiment.
+Na₃PS₄ is stable on its own and Na₃SbS₄ is slightly metastable, but both are thermodynamically unstable in contact with sodium. Each one reduces to wide-gap Na₂S plus a small-gap phase (Na₃Sb or Na₃P). On thermodynamics alone, both would therefore be expected to form a mixed-conducting interphase. Yet Yuan et al. report that Na₃SbS₄ forms a homogeneous protective interlayer against a sodium alloy anode. That suggests factors this calculation does not capture decide whether the interphase protects the cell: the anode chemistry, how the products are arranged, and reaction kinetics. Those are questions for experiment.
 
 ## Limitations
 
@@ -68,6 +68,6 @@ You need a free Materials Project API key (materialsproject.org). The script ask
 
 - Jain et al., "The Materials Project: a materials genome approach to accelerating materials innovation", *APL Materials* 1, 011002 (2013).
 - Ong et al., "Python Materials Genomics (pymatgen)", *Computational Materials Science* 68, 314 (2013).
-- Yuan, …, Zhao, "Self-sacrifice of sulfide electrolytes facilitating stable solid-state sodium–sulfur batteries", *Energy & Environmental Science* 18, 4288 (2025). DOI 10.1039/D4EE06171C.
+- Yuan, Y., Hu, Y., Gan, Y., Dong, Z., Wang, Y., Jin, E., Yang, M., Holness, F. B., Martins, V., Tu, Q., Zhao, Y., "Self-sacrifice of sulfide electrolytes facilitating stable solid-state sodium–sulfur batteries", *Energy & Environmental Science* 18, 4288 (2025). DOI 10.1039/D4EE06171C.
 
 Author: John Olamilekan Adebajo
